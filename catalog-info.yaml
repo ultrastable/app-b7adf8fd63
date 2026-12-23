@@ -3,8 +3,8 @@ apiVersion: backstage.io/v1alpha1
 kind: Component
 metadata:
   name: app-b7adf8fd63
-  title: "app-b7adf8fd63"
-  description: "app-b7adf8fd63: an autonomous system started from the Ultrastable seed and run by its own managers."
+  title: "New system"
+  description: "New system: an autonomous system started from the Ultrastable seed and run by its own managers."
   annotations:
     github.com/project-slug: ultrastable/app-b7adf8fd63
     backstage.io/source-location: "url:https://github.com/ultrastable/app-b7adf8fd63"

@@ -1,9 +1,9 @@
 {
   "$schema_version": "0.1.0",
   "identity": {
-    "name": "app-b7adf8fd63",
+    "name": "New system",
     "slug": "app-b7adf8fd63",
-    "summary": "app-b7adf8fd63: an autonomous system started from the Ultrastable seed and run by its own managers.",
+    "summary": "New system: an autonomous system started from the Ultrastable seed and run by its own managers.",
     "repo": "ultrastable/app-b7adf8fd63",
     "public_url": null,
     "license": "LicenseRef-Ultrastable-USL-1.0",

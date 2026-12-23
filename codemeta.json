@@ -1,8 +1,8 @@
 {
  "@context": "https://w3id.org/codemeta/3.0",
  "@type": "SoftwareSourceCode",
- "name": "app-b7adf8fd63",
- "description": "app-b7adf8fd63: an autonomous system started from the Ultrastable seed and run by its own managers.",
+ "name": "New system",
+ "description": "New system: an autonomous system started from the Ultrastable seed and run by its own managers.",
  "codeRepository": "https://github.com/ultrastable/app-b7adf8fd63",
  "url": "https://github.com/ultrastable/app-b7adf8fd63",
  "license": "https://github.com/ultrastable/app-b7adf8fd63/blob/main/LICENSE",

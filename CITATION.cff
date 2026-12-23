@@ -3,7 +3,7 @@ message: "If you use this work, please cite it as below."
 type: software
 authors:
   - name: "Rowan Brad Quni-Gudzinas"
-title: "app-b7adf8fd63"
-abstract: "app-b7adf8fd63: an autonomous system started from the Ultrastable seed and run by its own managers."
+title: "New system"
+abstract: "New system: an autonomous system started from the Ultrastable seed and run by its own managers."
 repository-code: "https://github.com/ultrastable/app-b7adf8fd63"
 license-url: "https://github.com/ultrastable/app-b7adf8fd63/blob/main/LICENSE"

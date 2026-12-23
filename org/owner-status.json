@@ -1,12 +1,10 @@
 {
- "state": "waiting-for-idea",
- "headline": "tell it your idea",
+ "state": "not-a-fit",
+ "headline": "not a fit yet",
  "link": "https://github.com/ultrastable/app-b7adf8fd63/issues/new?template=start.yml",
  "manual_steps": 0,
- "say": "Your system is ready to start. It needs one thing from you: what it should do, in your own words.",
- "doing": "Nothing is built until you say. The form has one question; everything after that is done for you.",
- "link_words": "Tell it your idea",
- "cards_with_links": [
-  "GATE-IDEA"
- ]
+ "say": "This idea reads like a one-off: something made once and not run again. Ultrastable is for things that keep running and keep being improved.",
+ "doing": "Nothing was started and nothing costs anything. Describe something that has to keep running and it starts from there.",
+ "link_words": "Describe it again",
+ "cards_with_links": []
 }

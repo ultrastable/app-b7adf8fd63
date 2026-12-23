@@ -1,6 +1,6 @@
-# app-b7adf8fd63
+# New system
 
-> app-b7adf8fd63: an autonomous system started from the Ultrastable seed and run by its own managers.
+> New system: an autonomous system started from the Ultrastable seed and run by its own managers.
 
 Every tick the system reconciles its state, takes its highest-priority item, does it, verifies it through an independent path, scores the prediction it logged and files the next improvement.
 
